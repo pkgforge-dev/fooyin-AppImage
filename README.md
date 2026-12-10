@@ -2,6 +2,8 @@
 
 # fooyin-AppImage 🐧
 
+As of Dec 09, 2026, this AppImage is now available directly on [fooyin](https://github.com/fooyin/fooyin)
+
 [![GitHub Downloads](https://img.shields.io/github/downloads/pkgforge-dev/fooyin-AppImage/total?logo=github&label=GitHub%20Downloads)](https://github.com/pkgforge-dev/fooyin-AppImage/releases/latest)
 [![CI Build Status](https://github.com/pkgforge-dev/fooyin-AppImage/actions/workflows/appimage.yml/badge.svg)](https://github.com/pkgforge-dev/fooyin-AppImage/releases/latest)
 [![Latest Stable Release](https://img.shields.io/github/v/release/pkgforge-dev/fooyin-AppImage)](https://github.com/pkgforge-dev/fooyin-AppImage/releases/latest)
